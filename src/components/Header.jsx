@@ -13,6 +13,8 @@ export default function Header() {
             <ul className='d-sm-flex'>
               <li><Link to="/">Home</Link></li>
               <li><Link to="/about">About</Link></li>
+              <li><Link to="/icons">Icons</Link></li>
+              <li><Link to="/form1">Form1</Link></li>
             </ul>
           </nav>
         </div>

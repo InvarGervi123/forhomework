@@ -5,6 +5,11 @@ header nav ul {
   padding:0;
 }
 
+small{
+  display: block;
+  color:red;
+}
+
 header nav ul a{
   color:black;
   /* להוריד קו תחתי */
